@@ -1,0 +1,8 @@
+﻿-- [Escenario 3 · B1] Ejecutar en Sesión B
+SET DEADLOCK_PRIORITY LOW;
+SET TRANSACTION ISOLATION LEVEL REPEATABLE READ;
+BEGIN TRANSACTION;
+
+SELECT ProductID, LocationID, Quantity
+FROM Production.ProductInventory
+WHERE ProductID = 707;
